@@ -1,0 +1,13 @@
+* Simple LED resistor driver approximation
+* Uses diode model as LED approximation.
+* Purpose: evaluate AI reasoning about current limiting resistor sizing.
+
+V1 in 0 DC 5
+R1 in led 330
+D1 led 0 DLED
+
+.model DLED D(Is=1e-20 N=2.0 Vfwd=2.0)
+
+.op
+.print dc v(led) i(V1)
+.end

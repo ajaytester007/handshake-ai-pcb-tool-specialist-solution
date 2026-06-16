@@ -1,0 +1,11 @@
+* Voltage Divider
+* Expected Vout = Vin * R2 / (R1 + R2)
+* Vin = 5V, R1 = 10k, R2 = 10k, Expected Vout = 2.5V
+
+V1 in 0 DC 5
+R1 in out 10k
+R2 out 0 10k
+
+.op
+.print dc v(out)
+.end

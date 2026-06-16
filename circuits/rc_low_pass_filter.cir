@@ -1,0 +1,11 @@
+* RC Low Pass Filter - Ngspice / Qucs-S compatible
+* Cutoff frequency approx: fc = 1 / (2*pi*R*C)
+* R = 1k, C = 100nF => fc approx 1591 Hz
+
+Vin in 0 AC 1 SIN(0 1 1000)
+R1 in out 1k
+C1 out 0 100n
+
+.ac dec 20 10 100k
+.print ac v(out)
+.end
